@@ -1,0 +1,81 @@
+{
+  "generated_utc": "2026-08-20T00:00:00+00:00",
+  "confirmed_through": "2026-08-18",
+  "live_through": "2026-08-20",
+  "sovereign": {
+    "monitor_state": "STRESS_BUILDING",
+    "core_comparable_0_100": 74.5,
+    "extended_diagnostic_0_100": 59.5,
+    "n_channels_used": 5,
+    "days_stale": 2,
+    "freshness_status": "CURRENT",
+    "channels_fired": 3,
+    "asof": "2026-08-18",
+    "RatesStress": 76.7,
+    "FXHardAssetStress": 79.9,
+    "FinancialTransmissionStress": 66.9
+  },
+  "structural": {
+    "combined": 71.9,
+    "debt_only": 43.8,
+    "deficit_only": 100.0,
+    "range_low": 43.8,
+    "range_high": 100.0,
+    "bucket": "HIGH"
+  },
+  "financial_conditions": {
+    "confirmed_score": 49.4,
+    "confirmed_direction": "NEUTRAL",
+    "live_score": 33.2,
+    "live_direction": "EASING",
+    "subchannels_live": {
+      "RatesConditions": 50.3,
+      "CreditConditions": 59.6,
+      "RiskConditions": 23.4,
+      "DollarConditions": 11.6,
+      "LiquidityConditions": 20.9
+    },
+    "subchannels_confirmed": {
+      "RatesConditions": 77.2,
+      "CreditConditions": 55.0,
+      "RiskConditions": 36.6,
+      "DollarConditions": 22.3,
+      "LiquidityConditions": 55.9
+    }
+  },
+  "btc": {
+    "regime": "UNCLASSIFIED",
+    "asof": "2026-08-20",
+    "ret_20d": 11.6,
+    "vs_spy_20d": 8.2,
+    "vs_gold_20d": 0.2,
+    "corr_spy_60": 0.33,
+    "corr_gold_60": 0.59,
+    "rule_checklist": [
+      {
+        "condition": "BTC 20D return > 0",
+        "met": true,
+        "value": "+11.6%"
+      },
+      {
+        "condition": "Gold 20D return > 0",
+        "met": true,
+        "value": "+11.3%"
+      },
+      {
+        "condition": "USD weaker (DXY 20D < 0)",
+        "met": true,
+        "value": "-2.5%"
+      },
+      {
+        "condition": "Sovereign stress >= 60",
+        "met": false,
+        "value": "59.5"
+      }
+    ]
+  },
+  "divergence_code": "SOV_UP_CONDITIONS_EASING",
+  "divergence_text": "Sovereign stress elevated while financial conditions ease",
+  "fc_change_confirmed_to_live": -16.3,
+  "sov_fc_correlation": 0.231
+}

@@ -1,0 +1,7 @@
+h,definition,PR_AUC,dPR_AUC
+5,median_neutral,0.3129,-0.0029
+5,rolling_residual,0.316,0.0003
+10,median_neutral,0.3399,-0.0003
+10,rolling_residual,0.3375,-0.0027
+20,median_neutral,0.3362,0.0024
+20,rolling_residual,0.3241,-0.0097

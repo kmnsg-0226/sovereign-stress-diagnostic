@@ -1,0 +1,5 @@
+control,type,date,RatesStress,FundingStress,FXHardAssetStress,FinancialTransmissionStress,LiquidityStress,OverallMarketStress,channels_fired,state
+US taper tantrum 2013,real-rate shock,2013-05-22,93.0,51.0,22.0,46.0,57.0,54.0,2,WATCH
+US inflation selloff 2022,inflation shock,2022-01-03,95.0,79.0,48.0,50.0,45.0,63.0,1,NORMAL
+US COVID risk-off 2020,ordinary risk-off,2020-02-19,14.0,43.0,14.0,60.0,73.0,41.0,0,NORMAL
+US reflation 2016,growth/reflation,2016-11-09,96.0,36.0,40.0,54.0,51.0,55.0,2,WATCH

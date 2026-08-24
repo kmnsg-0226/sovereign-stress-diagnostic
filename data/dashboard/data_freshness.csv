@@ -1,0 +1,7 @@
+source,frequency,latest,publication_lag,tier
+US Treasury / FRED rates,daily,2026-08-20,1 business day,confirmed
+Yahoo equities/FX/ETF,daily,2026-08-20,same day (unofficial),live
+BTC-USD,daily (7d/wk),2026-08-20,same day,live
+FRED BAA10Y credit,daily,2026-08-20,1 business day,confirmed
+IMF WEO structural,annual,current-year IMF estimate,"annual, revised",slow
+TreasuryDirect auctions,event,last 30Y auction,per auction,event

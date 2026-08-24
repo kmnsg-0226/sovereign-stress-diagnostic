@@ -1,0 +1,4 @@
+country,date,event_type,description,source,transmission,t0_used,windows_available,windows_pending
+UK,2022-09-28,central_bank_purchase,BoE emergency long-gilt purchases (LDI spiral),Bank of England,not_scored (non-US: FC score is US-only),,,
+Italy,2018-12-19,fiscal_reversal,budget revised to 2.04% after EU rejection,Italian government,not_scored (non-US: FC score is US-only),,,
+US,2026-08-19,debt_management_buyback,"Treasury long-end buyback expansion (a debt-management operation, NOT QE and not a monetary-policy easing)",US Treasury,"NO_MATERIAL_RESPONSE (on T+1, 2/5 easing conditions met)",2026-08-19,"T-20,T-5,T0,T+1","T+5,T+20"

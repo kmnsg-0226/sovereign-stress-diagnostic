@@ -1,0 +1,7 @@
+country,asof,core_comparable_stress,extended_diagnostic,n_channels_used,days_stale,freshness_status,structural_0_100,structural_debt_only,structural_deficit_only,RatesStress,FundingStress,FXHardAssetStress,FinancialTransmissionStress,LiquidityStress,OverallMarketStress,channels_fired,monitor_state,matrix_cell,structural_range_low,structural_range_high,structural_bucket,structural_weight_sensitive
+US,2026-08-18,74.5,59.5,5,2,CURRENT,71.9,43.8,100.0,76.7,25.4,79.9,66.9,48.8,59.5,3,STRESS_BUILDING,warning,44.0,100.0,HIGH,True
+UK,2026-07-31,48.8,43.3,4,20,STALE,31.2,27.9,34.5,90.3,,35.6,20.5,26.8,43.3,1,NORMAL,monitor,28.0,34.0,MODERATE,False
+Italy,2026-08-18,46.0,43.2,4,2,CURRENT,33.7,52.8,14.5,61.6,,25.0,51.4,34.9,43.2,0,NORMAL,monitor,14.0,53.0,MODERATE,True
+France,2026-08-18,41.4,36.7,4,2,CURRENT,45.6,38.5,52.7,61.6,,25.0,37.7,22.4,36.7,0,NORMAL,benign,38.0,53.0,MODERATE,False
+Germany,2026-08-18,46.4,39.2,4,2,CURRENT,16.4,0.0,32.7,73.2,,25.0,41.0,17.6,39.2,0,NORMAL,benign,0.0,33.0,LOW,True
+Japan,2026-07-31,33.0,48.2,4,20,STALE,50.0,100.0,0.0,70.4,,25.8,2.9,93.6,48.2,0,NORMAL,warning,0.0,100.0,HIGH,True

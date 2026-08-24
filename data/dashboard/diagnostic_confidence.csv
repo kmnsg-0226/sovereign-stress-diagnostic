@@ -1,0 +1,7 @@
+country,asof,diagnostic_confidence,coverage_score,reasons
+US,2026-08-18,MEDIUM-HIGH,90,"[""sovereign CDS unavailable""]"
+UK,2026-07-31,MEDIUM,55,"[""stale country inputs"", ""funding diagnostics limited"", ""sovereign CDS unavailable""]"
+Italy,2026-08-18,MEDIUM,60,"[""real yield unavailable"", ""breakeven unavailable"", ""funding diagnostics limited"", ""sovereign CDS unavailable""]"
+France,2026-08-18,MEDIUM,60,"[""real yield unavailable"", ""breakeven unavailable"", ""funding diagnostics limited"", ""sovereign CDS unavailable""]"
+Germany,2026-08-18,MEDIUM,60,"[""real yield unavailable"", ""breakeven unavailable"", ""funding diagnostics limited"", ""sovereign CDS unavailable""]"
+Japan,2026-07-31,LOW,35,"[""stale country inputs"", ""real yield unavailable"", ""breakeven unavailable"", ""funding diagnostics limited"", ""sovereign CDS unavailable""]"
